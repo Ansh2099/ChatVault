@@ -37,6 +37,10 @@ spring:
       max-file-size: 50MB
       max-request-size: 50MB
 
+  threads:
+    virtual:
+      enabled: true
+
 springdoc:
   default-produces-media-type: application/json
 
